@@ -33,14 +33,16 @@ La siguiente ventana nos permite escoger el emulador de terminal que queremos ut
 Posteriormente Git comenzara la instalación (tomara unos segundos) 
 ![11 - git](https://cloud.githubusercontent.com/assets/25909163/23929856/18541e34-08ff-11e7-9559-113e684e0846.PNG) 
 Por ultimo haremos click en el botón “Finish”
-![12 - git](https://cloud.githubusercontent.com/assets/25909163/23929857/1858ca6a-08ff-11e7-833a-52d8f74a15de.PNG) 
+
 3.	PRIMEROS PASOS CON GIT
 Ahora que ya tenemos Git instalado en nuestro sistema, debemos realizar una pequeña configuración en nuestro ambiente de trabajo. Esta tarea se debe realizar solamente una vez en el equipo de trabajo (si cambia de equipo deberá realizar esta configuración nuevamente en el nuevo equipo). De todos modos esta configuración también puede ser modificada en cualquier momento.
 Git incluye una herramienta llamada “Git Config” que permite realizar la configuración y definir la forma en la cual Git va a trabajar enm adelante. Esta herramienta se encuentra ubicada en “C:\ProgramData\Git\config” en sistemas de Windows Vista o Superiores.
 Para realizar esta tarea debe ejecutar la herramienta instalada “Git Bash”
 Antes de ejecutar comandos en Git, asegúrate de iniciar esta herramienta como Administrador.
 Una vez abierta la herramienta tendras en pantalla la siguiente consola:
-![13 - git](https://cloud.githubusercontent.com/assets/25909163/23929859/186739ba-08ff-11e7-87eb-bab565a4568b.PNG) 
+
+![12 - git](https://cloud.githubusercontent.com/assets/25909163/23929857/1858ca6a-08ff-11e7-833a-52d8f74a15de.PNG) 
+
 En este momento ingresaremos nuestros primero comandos Git los cuales deben ser la configuración de la herramienta. Para esto ejecuta los siguientes comandos:
 $ git config --global user.name "tu nombre"
 $ git config --global user.email tucorreo@electronico
