@@ -47,10 +47,15 @@ $ git config --global user.email tucorreo@electronico
 Una vez más aclaramos que este paso se ejecutara una sola ocasión, en lo posterior Git siempre usara estos datos para cualquier proceso o tarea que se ejecute.
 
 4.	EL EDITOR
-Una vez confgurada la identidad en Git, podemos configurar cual será nuestro editor por defecto, en caso de no hacerlo Git usara el editor por defecto del sistema operativo.
+Una vez configurada la identidad en Git, podemos configurar cual será nuestro editor por defecto, en caso de no hacerlo Git usara el editor por defecto del sistema operativo.
 Si usted quiere usar un editor diferente como Notepad++, ejecute el siguiente comando:
 $ git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -nosession"
+
 5.	VERIFICANDO LA CONFIGURACION
+
 Si usted quiere verificar sus confioguraciones , puede usar el comando git config –list, este le mostrara todos los paramteros que fueron establecidos hasta ese momento como se muestra a continuación:
+
+![13 - git](https://cloud.githubusercontent.com/assets/25909163/23929859/186739ba-08ff-11e7-87eb-bab565a4568b.PNG)
+
  
 
