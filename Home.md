@@ -59,5 +59,26 @@ Si usted quiere verificar sus confioguraciones , puede usar el comando git confi
 
 ![13 - git](https://cloud.githubusercontent.com/assets/25909163/23929859/186739ba-08ff-11e7-87eb-bab565a4568b.PNG)
 
- 
+6.     EMPEZANDO CON GITHUB
+
+Antes de comenzar, usted debe tener un conocimiento básico de: "Que es GIT?", "Cual es la diferencia con una herramienta centralizada de control de versionamiento". Asumo que si usted ha llegado a este punto, ha podido instalar y configurar Git en su equipo de manera correcta. De ser asi, es momento de aprender algunas cosas básicas de GIT.
+
+A continuación abordaremos los factores básicos que usted necesita para sacar provecho a la herramienta GIT.
+
+7.    TENER UN REPOSITORIO GIT
+
+Existen dos formas de tener un rpeositorio GIT:
+
+I.- "Importando un directorio de trabajo (ya existente en nuestro equipo) a un repositorio de GIT"
+II.-"Clonando un repositorio ya existente desde un servidor GIT a un directorio en nuestro equipo"
+
+Como primer paso, importaremos un directorio de trabajo a un repositorio GIT (primer caso) para este debe seguir los siguientes pasos:
+
+### 1.- Dirijase al directorio en el cual se encuentran los archivos que forman parte de su proyecto y forman parte de su colaboración dentro de un equipo. en mi caso 
+
+
+
+
+
+
 
