@@ -106,7 +106,30 @@ y nuevamente ejecutaremos el comandos "git status" para ver los efectos que caus
 
 ![image](https://cloud.githubusercontent.com/assets/25909163/24025875/a1e4b4fc-0a93-11e7-83d5-d11d4196f885.png)
 
-como se podra obsvervar, ahora todos los archivos se encuentran en color verde lo cual indica que estan con marca de seuimiento.
+como se podrá observar, ahora todos los archivos se encuentran en color verde lo cual indica que están con marca de seguimiento ademas de pasar a un estado o area de Stagging.
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24059929/53f7d17c-0b27-11e7-8815-410ef56ffe76.png)
+
+Veamos que sucede si realizamos un cambio a cualquira de nuestros archivos, en este caso al archivo 00_SETUP_CONFIGURATION.PS1 (en mi caso solo adicione texto a un comentario del scripts) y ejecutamos nuevamente el comando "GIT STATUS"
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24060971/f5e43986-0b2b-11e7-9dc1-61d9f8dce7e4.png)
+
+Como se podra ver, el archivo al cual le hicimos una pequeña modificación ha vuelto a ponerse de color rojo y de encuentra en el área Modified.
+
+Asumiremos que nuestro cambio es correcto, entonces debemos hacer que el archivo modificado sea llevado nuevamente al area de stage debajo del texto "changes to be commited" para esto haremos uso nuevamente del comando "GIT ADD"
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24061509/18c4c31a-0b2e-11e7-8cb2-454f84f0a968.png)
+
+posteriormente ejecutaremos nuevamente el comando "git status" y como se puede observar, el archivo 
+"00_SETUP_CONFIGURATION.PS1" esta nuevamente en el Stagging area.
+
+Ahora que ya sabemos los pasos basicos para administrar nuetro contenido de manera local, vamos a promover nuestros archios al repositorio (COMMIT) haciendo uso del comando para este proposito.
+
+"Git commit" lo cual nos mostrara la siguiente pantalla para que escribamos una breve descripcion de los archivos que estamos promoviendo en mi caso, escribir el texto "Mi primer commit"
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24062176/dbb0d56a-0b30-11e7-941a-37c66f61f2e9.png)
+
+ 
 
 
 
