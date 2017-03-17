@@ -74,7 +74,48 @@ II.-"Clonando un repositorio ya existente desde un servidor GIT a un directorio 
 
 Como primer paso, importaremos un directorio de trabajo a un repositorio GIT (primer caso) para este debe seguir los siguientes pasos:
 
-### 1.- Dirijase al directorio en el cual se encuentran los archivos que forman parte de su proyecto y forman parte de su colaboración dentro de un equipo. en mi caso 
+### 1.- Dirijase al directorio en el cual se encuentran los archivos que forman parte de su proyecto y forman parte de su colaboración dentro de un equipo. en mi caso : "C:\Users\my user\Desktop\DEVOPS\AWS_CLI\scripts 2" haciendo uso de la herramienta "Git Bash" para un mejor entendimiento mostramos la siguiente pantalla:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24024027/a05c1060-0a86-11e7-82d4-2ce41ec1c935.png)
+
+habiendonos posicionado en el directporio donde se encuentran nuestros archivos quwe forman parte de nuestra colaboración procedemos a ejecutar el commando "git init" lo cual nos debera dar el siguiente resultado:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24024143/6a4d6c52-0a87-11e7-8ab8-b0f9560eed8f.png)
+
+Como resultado se habra creado un subdirectorio .GIT el cual contiene todos los archivos necesarios para gestionar el repositorio local (la estructura del repositorio). Sin embargo, aun no se esta ejecutando ningun seguimiento a los archivos que se encuentran en nuestro directorio.
+
+posteriormente haremos uso del comando "git status" el cual nos dara como resultado el estado de nuestros archivos con respecto al repositorio como se muestra a continuacion:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24024855/ebb9071a-0a8c-11e7-83b6-29a56ce441be.png)
+
+Como se podra verificar, los archivos se muestran sin ninguna marca de seguimiento por lo cual ahora debemos asignar a los archivos el seguimiento respectivo. para esto usaremos el comando "Git add [nombre del archivo]" como se muestra acontinuacion, realizaremos esto con el archivo "00_SETUP_CONFIGURATION.PS1" como a continuacion se muestra:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24024971/bf4563e4-0a8d-11e7-83b0-b8d627196189.png)
+
+Ahora para verificar el cambio y asignación de seguimiento en el archivo indicado volveremos a ejecutar el comando "git status"
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24025004/04bf2068-0a8e-11e7-8318-eb69ca86f876.png)
+
+como se podra verificar, el archivo 00_SETUP_CONFIGURATION.PS1 se ha separado del grupo de los demas archivos y ha cambiado el color de su texto de rojo a verde, esto indica que el primer archivo ahora tiene marca de seguimiento.
+
+Ahora realizaremos lo mismo con los demas archivos, al igual que los comandos de Windows, Git nos permite hacer uso de comodines por tanto aplcaremos el comando "git add *.ps1".
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24025848/66f7b6be-0a93-11e7-9bce-e3cb202b5d62.png)
+
+y nuevamente ejecutaremos el comandos "git status" para ver los efectos que causo el comando anterior:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24025875/a1e4b4fc-0a93-11e7-83d5-d11d4196f885.png)
+
+como se podra obsvervar, ahora todos los archivos se encuentran en color verde lo cual indica que estan con marca de seuimiento.
+
+
+
+
+ 
+
+
+
+
 
 
 
