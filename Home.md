@@ -129,6 +129,59 @@ Ahora que ya sabemos los pasos basicos para administrar nuetro contenido de mane
 
 ![image](https://cloud.githubusercontent.com/assets/25909163/24062176/dbb0d56a-0b30-11e7-941a-37c66f61f2e9.png)
 
+Debido a que GIt esta haciendo uso del editor VIM de linux (usualmente es por defecto el editor instalado) debemos comentar los cambios que estamos promoviendo (al hacer commit) y grabar el contenido del archivo de texto mostrado. Para esto debemos acudir un poco a nuestros conocimientos de linux entonces debemos salir del modo editor presionando la tecla <ESC> para posteriormente escribir el comando wq: (write and quit) y por ultimo ENTER.
+
+Se debe tener en cuenta que si no adicionamos ningun texto descriptivo a nuestra promoción de contenido, GIT abortara el proceso.
+
+# TRABAJANDO CON REPOSITORIOS REMOTOS
+
+Para poder colaborar enviando su contenido a repositorios remotos, se debe conocer como gestionar los repositorios remotos que generalmente estan alojados en servidores en la nube. La colaboracion con otros miembros incluye la gestion de estos repositorios mediante los metodos Push and Pull para entregar y obtener conetnido en los repositorios. La gestion de repositorios tambien inlcuye como adicionar y quitar repositorios que ya no son validos, gestion de bracnhes (ramas), definir si deben tener segujiento o no, etc.  A partir de este punto en adelante comenzaremos el desarrollo de estos puntos.
+
+# ADICIONANDO REPOSITORIOS REMOTOS
+
+Para adicionar un nuevo repositorio en GIT se puede realizar la ejecucion de un comando "git remote add <shortname> <url>" pero antes veremos cual es el estado de nuestros repositorio mediante el comando "git remote -v"
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24074105/b9953d10-0bd8-11e7-9c6f-f34e3b5ea00f.png)
+
+como se puede ver, no tenemos ningu repositorio remoto. ahora adicionaremos el repositorio 
+"aws_scripts".
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24074173/cee710e8-0bd9-11e7-9a4f-086bb924d9e0.png)
+
+ahora ejecutaremos nuevamente el comando "git remote -v" y veremos que nuestro resultado ahora muestra los repositorios existentes de manera remota.
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24074219/b74c1a9a-0bda-11e7-95ad-a3e409ec7dfe.png)
+
+Nos concetraremos en el repositorio que tiene el texto PUSH.
+
+# LLEVANDO NUESTRO CONTENIDO AL REPOSITORIO REMOTO - P U S H 
+
+Una vez que tenemos listo nuestro repositorio remoto debemos realizar el envio de nuestro contenido. para esto haremos uso del comando: "git push origin master" 
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24074257/94cb3478-0bdb-11e7-9751-4a3b2ebe4ac7.png)
+
+Como podras onbservar, he cambiado la palabra "origin" por el nombre corto de mi repositorio "aws_script".
+En este punto es posible que nuestro antivirus o nuestro software de seguridad nos informe de un intento de conexion dudoso sim embargo como sabemos que es algo inciado por nosotros debemos aprobar este enlace.
+
+Posteriormente aparecera una pantalla en la cual Git HUB nos pedira que insertemos nuestro login y password.
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24074282/e2a56614-0bdb-11e7-9e33-d98994294759.png)
+
+
+Habiendo ingresado nuestros credenciales, podemos verificar que el comando ejecuta sin problemas. (en mi caso em equivoque de password por lo cual les pido omitan el mensaje de error)
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24074295/3aae7abc-0bdc-11e7-8a90-8dbb2bde1988.png)
+
+Y ahora podemos ingresar a www.github para verificar que nuestro contenido ha sido publicado en el repositorio en el cual hemos estado trabajando.
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24074307/796f1edc-0bdc-11e7-9239-ce1c29cd7a4d.png)
+
+
+
+
+
+
+
  
 
 
