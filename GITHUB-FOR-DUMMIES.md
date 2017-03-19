@@ -216,3 +216,11 @@ Debemos recordar que nos encontramos en un ambiente colaborativo por tanto es mu
 
 Es en este punto donde BRANCH viene a apoyar el trabajo. Branch permite a cada desarrollado o colaborador trabajar en una copia del código original (master) de forma aislada para evitar complicaciones o perjuicios en el desarrollo. De todos modos este trabajo aislado puede ser unido (merge) mas adelante al trabajo principal (master) de forma fácil.
 
+### QUE ES UN BRANCH? (RAMA)
+
+Branch es esencialmente una linea de desarrollo independiente. Es muy útil cuando un colaborador desea trabajar en nuevas características o corrección de errores de código (bugs) debido a que como ya lo hemos dicho, aísla el código en una copia de tal forma que el código principal no se vea afectado por el aporte de los demás miembros.
+
+
+
+
+
