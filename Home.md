@@ -1,14 +1,14 @@
 BIENVENIDO A NUESTRA PRIMERA PUBLICACION EN WIKI-GITHUB...... USANDO GITHUB
 
-# **1.	INTRODUCCION A GITHUB**
+# INTRODUCCION A GITHUB**
 Desarrollado por Linux Torvalds, GitHub es una herramienta que nos permite almacenar nuestro contenido (proyectos, archivos, código, etc.) utilizando el sistema de control de versiones Git.  Permitiendo además el trabajo en equipo de varios desarrolladores quienes orientados a un mismo objetivo incluyendo aspectos de control de versiones, control de calidad, aprobación para pases a producción seguimiento en tiempos de desarrollo, etc.
 ## 1.1.	USO DE GITHUB
 Para el uso de esta herramienta lo primero es crear una cuenta, para este efecto uno puede hacerlo de forma gratuita en la página www.github.com (no se explica cómo se procede a la creación de una cuenta debido a que esta tarea es sencilla).
 Una vez que tengamos una cuenta en GitHub, tendremos que instalar las herramientas necesarias en nuestro sistema que nos permitirán hacer uso de GitHub. En este caso realizaremos la explicación haciendo uso de un sistema operativo Microsoft Windows. Con este propósito se debe instalar la herramienta GIT.
 
-# 2.	INSTALACION DE LA HERRAMIENTA GIT
+# INSTALACION DE LA HERRAMIENTA GIT
 La instalación de Git en Windows es tan sencilla como la instalación de cualquier otra herramienta pequeña, para esto se deben seguir los siguientes pasos:
-1.- Visite el sitio  http://git-scm.com/download/win donde usted accederá a la siguiente pantalla:
+## Visite el sitio  http://git-scm.com/download/win donde usted accederá a la siguiente pantalla:
 ![01 - git](https://cloud.githubusercontent.com/assets/25909163/23929580/a56bb87e-08fd-11e7-9ea7-2dc07ccfb15e.PNG)
 Como se había comentado anteriormente. Este documento se concentra en el uso de GitHub bajo un entorno Windows por lo cual haremos click en este sistema operativo (recuadro de color rojo)
 
@@ -16,11 +16,11 @@ Como se había comentado anteriormente. Este documento se concentra en el uso de
 
 La herramienta Git comenzara a descargarse de manera automática por lo cual debemos recordar donde descargamos el archivo para su posterior ejecución. En este caso descargaremos el archivo en la carpeta “Herramientas Git” la cual se encuentra en el escritorio.
 ![03 - git](https://cloud.githubusercontent.com/assets/25909163/23929846/1816cc14-08ff-11e7-9e4c-cb17823fe159.PNG) 
-Posteriormente, ejecute el archivo recientemente descargado, la herramienta recientemente descargada le guiara en su instalación con los siguientes pasos:
+## Posteriormente, ejecute el archivo recientemente descargado, la herramienta recientemente descargada le guiara en su instalación con los siguientes pasos:
 ![04 - git](https://cloud.githubusercontent.com/assets/25909163/23929848/181f2ada-08ff-11e7-831e-206287456c3f.PNG) 
-Haga click en el botón con el texto “Next>”
+## Haga click en el botón con el texto “Next>”
 ![05 - git](https://cloud.githubusercontent.com/assets/25909163/23929849/18247486-08ff-11e7-880a-8c812a1dc00a.PNG)
-Como siguiente paso la herramienta le mostrara las opciones con las que puede isntalarse, en nuestro caso dejaremos las opciones en su estado pre establecido. Haga click nuevamente en el botón “Next>”
+## Como siguiente paso la herramienta le mostrara las opciones con las que puede isntalarse, en nuestro caso dejaremos las opciones en su estado pre establecido. Haga click nuevamente en el botón “Next>”
 ![06 - git](https://cloud.githubusercontent.com/assets/25909163/23929851/1829b900-08ff-11e7-92ef-7c5a454282e4.PNG)
 En la siguiente pantalla Git nos pregunta de que forma deseamos usar esta herramienta, la primera es la instalación solamente de Git Bash sin modificar el sistema operatvivo, la segunda (recomendada) permitirá hacer uso de los comandos de Git desde la herramienta de consola de Windows (conocida también como Command Prompt) y por ultimo (no recomendada) la inclusión en su totalidad de los comandos Git en el COmmand Prompt del sistema operativo, esto causara que algunos comandos propios de Windows como Find and Sort dejen de funcionar.  Para este ejemplo haremos caso a la misma recomendación y haremos uso de la segunda opción “Use Git from the Windows Command Prompt” como se muestra en la siguiente imagen:
 ![07 - git](https://cloud.githubusercontent.com/assets/25909163/23929852/183c32e2-08ff-11e7-8693-0031b14b40df.PNG)
@@ -34,7 +34,7 @@ Posteriormente Git comenzara la instalación (tomara unos segundos)
 ![11 - git](https://cloud.githubusercontent.com/assets/25909163/23929856/18541e34-08ff-11e7-9559-113e684e0846.PNG) 
 Por ultimo haremos click en el botón “Finish”
 
-3.	PRIMEROS PASOS CON GIT
+# PRIMEROS PASOS CON GIT
 Ahora que ya tenemos Git instalado en nuestro sistema, debemos realizar una pequeña configuración en nuestro ambiente de trabajo. Esta tarea se debe realizar solamente una vez en el equipo de trabajo (si cambia de equipo deberá realizar esta configuración nuevamente en el nuevo equipo). De todos modos esta configuración también puede ser modificada en cualquier momento.
 Git incluye una herramienta llamada “Git Config” que permite realizar la configuración y definir la forma en la cual Git va a trabajar enm adelante. Esta herramienta se encuentra ubicada en “C:\ProgramData\Git\config” en sistemas de Windows Vista o Superiores.
 Para realizar esta tarea debe ejecutar la herramienta instalada “Git Bash”
@@ -48,24 +48,24 @@ $ git config --global user.name "tu nombre"
 $ git config --global user.email tucorreo@electronico
 Una vez más aclaramos que este paso se ejecutara una sola ocasión, en lo posterior Git siempre usara estos datos para cualquier proceso o tarea que se ejecute.
 
-4.	EL EDITOR
+# EL EDITOR
 Una vez configurada la identidad en Git, podemos configurar cual será nuestro editor por defecto, en caso de no hacerlo Git usara el editor por defecto del sistema operativo.
 Si usted quiere usar un editor diferente como Notepad++, ejecute el siguiente comando:
 $ git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -nosession"
 
-5.	VERIFICANDO LA CONFIGURACION
+# VERIFICANDO LA CONFIGURACION
 
 Si usted quiere verificar sus confioguraciones , puede usar el comando git config –list, este le mostrara todos los paramteros que fueron establecidos hasta ese momento como se muestra a continuación:
 
 ![13 - git](https://cloud.githubusercontent.com/assets/25909163/23929859/186739ba-08ff-11e7-87eb-bab565a4568b.PNG)
 
-6.     EMPEZANDO CON GITHUB
+# EMPEZANDO CON GITHUB
 
 Antes de comenzar, usted debe tener un conocimiento básico de: "Que es GIT?", "Cual es la diferencia con una herramienta centralizada de control de versionamiento". Asumo que si usted ha llegado a este punto, ha podido instalar y configurar Git en su equipo de manera correcta. De ser asi, es momento de aprender algunas cosas básicas de GIT.
 
 A continuación abordaremos los factores básicos que usted necesita para sacar provecho a la herramienta GIT.
 
-7.    TENER UN REPOSITORIO GIT
+# TENER UN REPOSITORIO GIT
 
 Existen dos formas de tener un rpeositorio GIT:
 
@@ -175,27 +175,3 @@ Habiendo ingresado nuestros credenciales, podemos verificar que el comando ejecu
 Y ahora podemos ingresar a www.github para verificar que nuestro contenido ha sido publicado en el repositorio en el cual hemos estado trabajando.
 
 ![image](https://cloud.githubusercontent.com/assets/25909163/24074307/796f1edc-0bdc-11e7-9239-ce1c29cd7a4d.png)
-
-
-
-
-
-
-
- 
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
