@@ -175,7 +175,3 @@ Habiendo ingresado nuestros credenciales, podemos verificar que el comando ejecu
 Y ahora podemos ingresar a www.github para verificar que nuestro contenido ha sido publicado en el repositorio en el cual hemos estado trabajando.
 
 ![image](https://cloud.githubusercontent.com/assets/25909163/24074307/796f1edc-0bdc-11e7-9239-ce1c29cd7a4d.png)
-
-
-
-![image](https://cloud.githubusercontent.com/assets/25909163/24081812/12ed254a-0c91-11e7-899b-353791cfd38d.png)
