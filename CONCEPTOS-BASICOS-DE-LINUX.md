@@ -668,7 +668,9 @@ Download and store it with a different name.
 
 $ wget -O taglist.zip http://www.vim.org/scripts/download_script.php?src_id=7701
 
-DIFERENCIAS ENTRE LINUX Y UNIX
+# DIFERENCIAS ENTRE LINUX Y UNIX
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24269164/8be59f2e-0fe6-11e7-9f14-075680438e11.png)
 
 Main Difference
 
