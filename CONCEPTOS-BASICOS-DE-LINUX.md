@@ -48,7 +48,7 @@ La Estructura
 
 # COMANDOS MAS USUALES DE LINUX
 
-1. tar command examples
+### 1. tar command examples
 
 Create a new tar archive.
 
@@ -61,12 +61,10 @@ View an existing tar archive.
 $ tar tvf archive_name.tar
 More tar examples: The Ultimate Tar Command Tutorial with 10 Practical Examples
 
-2. grep command examples
+### 2. grep command examples
 
 Search for a given string in a file (case in-sensitive search).
 
-
- 
 $ grep -i "the" demo_file
 Print the matched line, along with the 3 lines after it.
 
@@ -76,7 +74,7 @@ Search for a given string in all files recursively
 $ grep -r "ramesh" *
 More grep examples: Get a Grip on the Grep! – 15 Practical Grep Command Examples
 
-3. find command examples
+### 3. find command examples
 
 Find files using file-name ( case in-sensitve find)
 
@@ -89,7 +87,7 @@ Find all empty files in home directory
 # find ~ -empty
 More find examples: Mommy, I found it! — 15 Practical Linux Find Command Examples
 
-4. ssh command examples
+### 4. ssh command examples
 
 Login to remote host
 
@@ -103,7 +101,7 @@ $ ssh -V
 OpenSSH_3.9p1, OpenSSL 0.9.7a Feb 19 2003
 More ssh examples: 5 Basic Linux SSH Client Commands
 
-5. sed command examples
+### 5. sed command examples
 
 When you copy a DOS file to Unix, you could find \r\n in the end of each line. This example converts the DOS file format to Unix file format using sed command.
 
@@ -116,7 +114,7 @@ Add line number for all non-empty-lines in a file
 $ sed '/./=' thegeekstuff.txt | sed 'N; s/\n/ /'
 More sed examples: Advanced Sed Substitution Examples
 
-6. awk command examples
+### 6. awk command examples
 
 Remove duplicate lines using awk
 
@@ -129,7 +127,7 @@ Print only specific field from a file.
 $ awk '{print $2,$5;}' employee.txt
 More awk examples: 8 Powerful Awk Built-in Variables – FS, OFS, RS, ORS, NR, NF, FILENAME, FNR
 
-7. vim command examples
+### 7. vim command examples
 
 Go to the 143rd line of file
 
@@ -142,7 +140,7 @@ Open the file in read only mode.
 $ vim -R /etc/passwd
 More vim examples: How To Record and Play in Vim Editor
 
-8. diff command examples
+### 8. diff command examples
 
 Ignore white space while comparing.
 
@@ -153,7 +151,7 @@ Ignore white space while comparing.
 > Jason Bourne
 More diff examples: Top 4 File Difference Tools on UNIX / Linux – Diff, Colordiff, Wdiff, Vimdiff
 
-9. sort command examples
+### 9. sort command examples
 
 Sort a file in ascending order
 
@@ -164,7 +162,8 @@ $ sort -r names.txt
 Sort passwd file by 3rd field.
 
 $ sort -t: -k 3n /etc/passwd | more
-10. export command examples
+
+### 10. export command examples
 
 To view oracle related environment variables.
 
@@ -176,7 +175,8 @@ declare -x ORACLE_TERM="xterm"
 To export an environment variable:
 
 $ export ORACLE_HOME=/u01/app/oracle/product/10.2.0
-11. xargs command examples
+
+### 11. xargs command examples
 
 Copy all images to external hard-drive
 
@@ -187,7 +187,8 @@ Search all jpg images in the system and archive it.
 Download all the URLs mentioned in the url-list.txt file
 
 # cat url-list.txt | xargs wget –c
-12. ls command examples
+
+### 12. ls command examples
 
 Display filesize in human readable format (e.g. KB, MB etc.,)
 
@@ -201,11 +202,11 @@ Visual Classification of Files With Special Characters Using ls -F
 $ ls -F
 More ls examples: Unix LS Command: 15 Practical Examples
 
-13. pwd command
+### 13. pwd command
 
 pwd is Print working directory. What else can be said about the good old pwd who has been printing the current directory name for ages.
 
-14. cd command examples
+### 14. cd command examples
 
 Use “cd -” to toggle between the last two directories
 
@@ -213,7 +214,7 @@ Use “shopt -s cdspell” to automatically correct mistyped directory names on 
 
 More cd examples: 6 Awesome Linux cd command Hacks
 
-15. gzip command examples
+### 15. gzip command examples
 
 To create a *.gz compressed file:
 
@@ -226,7 +227,7 @@ Display compression ratio of the compressed file using gzip -l
 $ gzip -l *.gz
          compressed        uncompressed  ratio uncompressed_name
               23709               97975  75.8% asp-patch-rpms.txt
-16. bzip2 command examples
+### 16. bzip2 command examples
 
 To create a *.bz2 compressed file:
 
@@ -236,7 +237,7 @@ To uncompress a *.bz2 file:
 bzip2 -d test.txt.bz2
 More bzip2 examples: BZ is Eazy! bzip2, bzgrep, bzcmp, bzdiff, bzcat, bzless, bzmore examples
 
-17. unzip command examples
+### 17. unzip command examples
 
 To extract a *.zip compressed file:
 
@@ -251,21 +252,23 @@ Archive:  jasper.zip
     32169  08-25-98 21:07   classes_
     15964  08-25-98 21:07   classes_names
     10542  08-25-98 21:07   classes_ncomp
-18. shutdown command examples
+
+### 18. shutdown command examples
 
 Shutdown the system and turn the power off immediately.
 
-# shutdown -h now
+ "# shutdown -h now"
 Shutdown the system after 10 minutes.
 
-# shutdown -h +10
+ "# shutdown -h +10"
 Reboot the system using shutdown command.
 
-# shutdown -r now
+ "# shutdown -r now"
 Force the filesystem check during reboot.
 
-# shutdown -Fr now
-19. ftp command examples
+ "# shutdown -Fr now"
+
+### 19. ftp command examples
 
 Both ftp and secure ftp (sftp) has similar commands. To connect to a remote server and download multiple files, do the following.
 
@@ -281,7 +284,7 @@ ftp> mls *.html -
 /ftptest/usage.html
 More ftp examples: FTP and SFTP Beginners Guide with 10 Examples
 
-20. crontab command examples
+### 20. crontab command examples
 
 View crontab entry for a specific user
 
@@ -291,7 +294,7 @@ Schedule a cron job every 10 minutes.
 */10 * * * * /home/ramesh/check-disk-space
 More crontab examples: Linux Crontab: 15 Awesome Cron Job Examples
 
-21. service command examples
+### 21. service command examples
 
 Service command is used to run the system V init scripts. i.e Instead of calling the scripts located in the /etc/init.d/ directory with their full path, you can use the service command.
 
@@ -304,7 +307,8 @@ service --status-all
 Restart a service.
 
 # service ssh restart
-22. ps command examples
+
+### 22. ps command examples
 
 ps command is used to display information about the processes that are running in the system.
 
@@ -316,7 +320,8 @@ $ ps -ef | more
 To view current running processes in a tree structure. H option stands for process hierarchy.
 
 $ ps -efH | more
-23. free command examples
+
+### 23. free command examples
 
 This command is used to display the free, used, swap memory available in the system.
 
@@ -342,7 +347,8 @@ Mem:       3566408    1592148    1974260          0     204260     912556
 -/+ buffers/cache:     475332    3091076
 Swap:      4000176          0    4000176
 Total:     7566584    1592148    5974436
-24. top command examples
+
+### 24. top command examples
 
 top command displays the top processes in the system ( by default sorted by cpu usage ). To sort top output by any column, Press O (upper-case O) , which will display all the possible columns that you can sort by as shown below.
 
@@ -358,7 +364,7 @@ To displays only the processes that belong to a particular user use -u option. T
 $ top -u oracle
 More top examples: Can You Top This? 15 Practical Linux Top Command Examples
 
-25. df command examples
+### 25. df command examples
 
 Displays the file system disk space usage. By default df -k displays output in bytes.
 
@@ -378,7 +384,8 @@ ramesh@ramesh-laptop:~$ df -T
 Filesystem    Type   1K-blocks      Used Available Use% Mounted on
 /dev/sda1     ext4    29530400   3233120  24797216  12% /
 /dev/sda2     ext4   120367992  50171596  64082060  44% /home
-26. kill command examples
+
+### 26. kill command examples
 
 Use kill command to terminate a process. First get the process id using ps -ef command, then use kill -9 to kill the running Linux process as shown below. You can also use killall, pkill, xkill to terminate a unix process.
 
@@ -388,7 +395,7 @@ ramesh    7243  7222  9 22:43 pts/2    00:00:00 vim
 $ kill -9 7243
 More kill examples: 4 Ways to Kill a Process – kill, killall, pkill, xkill
 
-27. rm command examples
+### 27. rm command examples
 
 Get confirmation before removing the file.
 
@@ -401,7 +408,8 @@ $ rm -i file*
 Following example recursively removes all files and directories under the example directory. This also removes the example directory itself.
 
 $ rm -r example
-28. cp command examples
+
+### 28. cp command examples
 
 Copy file1 to file2 preserving the mode, ownership and timestamp.
 
@@ -409,7 +417,8 @@ $ cp -p file1 file2
 Copy file1 to file2. if file2 exists prompt for confirmation before overwritting it.
 
 $ cp -i file1 file2
-29. mv command examples
+
+### 29. mv command examples
 
 Rename file1 to file2. if file2 exists prompt for confirmation before overwritting it.
 
@@ -419,7 +428,8 @@ Note: mv -f is just the opposite, which will overwrite file2 without prompting.
 mv -v will print what is happening during file rename, which is useful while specifying shell metacharacters in the file name argument.
 
 $ mv -v file1 file2
-30. cat command examples
+
+### 30. cat command examples
 
 You can view multiple files at the same time. Following example prints the content of file1 followed by file2 to stdout.
 
@@ -433,7 +443,8 @@ $ cat -n /etc/logrotate.conf
     4	    create 0660 root utmp
     5	    rotate 1
     6	}
-31. mount command examples
+
+### 31. mount command examples
 
 To mount a file system, you should first create a directory and mount it as shown below.
 
@@ -443,7 +454,8 @@ To mount a file system, you should first create a directory and mount it as show
 You can also add this to the fstab for automatic mounting. i.e Anytime system is restarted, the filesystem will be mounted.
 
 /dev/sdb1 /u01 ext2 defaults 0 2
-32. chmod command examples
+
+### 32. chmod command examples
 
 chmod command is used to change the permissions for a file or directory.
 
@@ -458,7 +470,7 @@ Apply the file permissions recursively to all the files in the sub-directories.
 $ chmod -R ug+rwx file.txt
 More chmod examples: 7 Chmod Command Examples for Beginners
 
-33. chown command examples
+### 33. chown command examples
 
 chown command is used to change the owner and group of a file. \
 
@@ -468,7 +480,8 @@ $ chown oracle:dba dbora.sh
 Use -R to change the ownership recursively.
 
 $ chown -R oracle:dba /home/oracle
-34. passwd command examples
+
+### 34. passwd command examples
 
 Change your password from command line using passwd. This will prompt for the old password followed by the new password.
 
@@ -479,7 +492,8 @@ Super user can use passwd command to reset others password. This will not prompt
 Remove password for a specific user. Root user can disable password for a specific user. Once the password is disabled, the user can login without entering the password.
 
 # passwd -d USERNAME
-35. mkdir command examples
+
+### 35. mkdir command examples
 
 Following example creates a directory called temp under your home directory.
 
@@ -487,7 +501,8 @@ $ mkdir ~/temp
 Create nested directories using one mkdir command. If any of these directories exist already, it will not display any error. If any of these directories doesn’t exist, it will create them.
 
 $ mkdir -p dir1/dir2/dir3/dir4/
-36. ifconfig command examples
+
+### 36. ifconfig command examples
 
 Use ifconfig command to view or configure a network interface on the Linux system.
 
@@ -501,7 +516,7 @@ $ ifconfig eth0 up
 $ ifconfig eth0 down
 More ifconfig examples: Ifconfig: 7 Examples To Configure Network Interface
 
-37. uname command examples
+### 37. uname command examples
 
 Uname command displays important information about the system such as — Kernel name, Host name, Kernel release number,
 Processor type, etc.,
@@ -510,7 +525,8 @@ Sample uname output from a Ubuntu laptop is shown below.
 
 $ uname -a
 Linux john-laptop 2.6.32-24-generic #41-Ubuntu SMP Thu Aug 19 01:12:52 UTC 2010 i686 GNU/Linux
-38. whereis command examples
+
+### 38. whereis command examples
 
 When you want to find out where a specific Unix command exists (for example, where does ls command exists?), you can execute the following command.
 
@@ -520,7 +536,8 @@ When you want to search an executable from a path other than the whereis default
 
 $ whereis -u -B /tmp -f lsmk
 lsmk: /tmp/lsmk
-39. whatis command examples
+
+### 39. whatis command examples
 
 Whatis command displays a single line description about a command.
 
@@ -529,7 +546,8 @@ ls		(1)  - list directory contents
 
 $ whatis ifconfig
 ifconfig (8)         - configure a network interface
-40. locate command examples
+
+### 40. locate command examples
 
 Using locate command you can quickly search for the location of a specific file (or group of files). Locate command uses the database created by updatedb.
 
@@ -544,7 +562,8 @@ $ locate crontab
 /usr/share/man/man5/anacrontab.5.gz
 /usr/share/man/man5/crontab.5.gz
 /usr/share/vim/vim72/syntax/crontab.vim
-41. man command examples
+
+### 41. man command examples
 
 Display the man page of a specific command.
 
@@ -569,7 +588,8 @@ crontab (1)          - maintain crontab files for individual users (V3)
 crontab (5)          - tables for driving cron
 
 $ man 5 crontab
-42. tail command examples
+
+### 42. tail command examples
 
 Print the last 10 lines of a file by default.
 
@@ -582,7 +602,7 @@ View the content of the file in real time using tail -f. This is useful to view 
 $ tail -f log-file
 More tail examples: 3 Methods To View tail -f output of Multiple Log Files in One Terminal
 
-43. less command examples
+### 43. less command examples
 
 less is very efficient while viewing huge log files, as it doesn’t need to load the full file while opening.
 
@@ -593,7 +613,7 @@ CTRL+F – forward one window
 CTRL+B – backward one window
 More less examples: Unix Less Command: 10 Tips for Effective Navigation
 
-44. su command examples
+### 44. su command examples
 
 Switch to a different user account using su command. Super user can switch to any other user without entering their password.
 
@@ -606,7 +626,8 @@ Execute a single command from a different account name. In the following example
 Login to a specified user account, and execute the specified shell instead of the default shell.
 
 $ su -s 'SHELLNAME' USERNAME
-45. mysql command examples
+
+### 45. mysql command examples
 
 mysql is probably the most widely used open source database on Linux. Even if you don’t run a mysql database on your server, you might end-up using the mysql command ( client ) to connect to a mysql database running on the remote server.
 
@@ -618,7 +639,7 @@ To connect to a local mysql database.
 $ mysql -u root -p
 If you want to specify the mysql root password in the command line itself, enter it immediately after -p (without any space).
 
-46. yum command examples
+### 46. yum command examples
 
 To install apache using yum.
 
@@ -629,7 +650,8 @@ $ yum update httpd
 To uninstall/remove apache using yum.
 
 $ yum remove httpd
-47. rpm command examples
+
+### 47. rpm command examples
 
 To install apache using rpm.
 
@@ -642,14 +664,14 @@ To uninstall/remove apache using rpm.
 # rpm -ev httpd
 More rpm examples: RPM Command: 15 Examples to Install, Uninstall, Upgrade, Query RPM Packages
 
-48. ping command examples
+### 48. ping command examples
 
 Ping a remote host by sending only 5 packets.
 
 $ ping -c 5 gmail.com
 More ping examples: Ping Tutorial: 15 Effective Ping Command Examples
 
-49. date command examples
+### 49. date command examples
 
 Set the system date:
 
@@ -659,7 +681,8 @@ Once you’ve changed the system date, you should syncronize the hardware clock 
 # hwclock –systohc
 
 # hwclock --systohc –utc
-50. wget command examples
+
+### 50. wget command examples
 
 The quick and effective method to download software, music, video from internet is using wget command.
 
