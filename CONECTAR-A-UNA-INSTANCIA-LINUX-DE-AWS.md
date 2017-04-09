@@ -1,0 +1,50 @@
+# INTRODUCCIÓN
+
+Si estas inmerso en el mundo de AWS seguramente ya sabes que es una instancia de Windows y la manera de acceder a ella (que es sencilla) sin embargo si eres una persona que no esta muy familiarizada con hacer el mismo proceso pero con instancias Linux, este corto tutorial te va a ayudar.
+
+#  QUE NECESITAS?
+
+El sistema operativo LINUX de forma nativa, no cuenta con una herramienta de acceso remoto gráfica como Windows (por motivos obvios) por lo cual se debe considerar el uso de la herramienta PUTTY (http://www.putty.org/) la cual nos permitirá conectarnos mediante una consola con nuestra maquina linux en AWS.
+
+Para identificar la instancia con la cual deseamos conectarnos, es necesario obtener la dirección DNS con la cual configuraremos la herramienta Putty, para esto es necesario que copies la dirección de la pantalla de instancia como se muestra a continuación:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24841878/7bbedd26-1d5c-11e7-96c2-d4b75dde5ed4.png)
+
+La direccion DNS es aquella que es una cadena de carateres seguida de "amazonaws.com".
+
+Por ultimo necesitas la llave de Key-Pair.PEM maestra que fue generada para tu cuenta al momento de su apertura.
+
+antes de seguir debemos hacer una pequeña conversión de nuestro archivo Key-Pair.PEM al formato PPK que es el reconocido y utilizado por Putty. Para esto primero debemos abrir la herramienta PuttyGen :
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24841973/fb19ad20-1d5d-11e7-90f3-7cc1533f3dd2.png)
+
+Presiona el el botón LOAD y busca el archivo .PEM que es el Key-Pair asignado a tu cuenta como se muestra a continuación (asegúrate de establecer que se muestren todos los archivos):
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24841994/5c029584-1d5e-11e7-9dbf-25b4e8896055.png)
+
+Abre el archivo y PuttyGEn importara el archivo como se muestra en la siguiente pantalla:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24842003/88d7b436-1d5e-11e7-935f-4f0d7096204c.png)
+
+Para guardar el certificado recientemente abierto en el nuevo formato presiona el boton "Save Private Key" (si gustas puedes poner un password pero a efectos de hacer este mini tutorial mas simple obviaremos este paso).
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24842014/db84c890-1d5e-11e7-94e9-106955e296b7.png)
+
+
+
+
+
+
+
+
+
+Para conectarnos
+![image](https://cloud.githubusercontent.com/assets/25909163/24841925/5b70d258-1d5d-11e7-9612-a20187420e82.png)
+
+En el TextBox "Host Name (Or IP Address)" introduce la direccion DNS que copiaste anteriormente como se muestra 
+
+
+
+
+
+
