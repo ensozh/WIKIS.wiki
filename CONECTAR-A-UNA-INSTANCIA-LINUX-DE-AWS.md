@@ -39,20 +39,33 @@ Así habrás generado el archivo PPK como se muestra a continuación (archivo PE
 ![image](https://cloud.githubusercontent.com/assets/25909163/24842080/0182ca5a-1d60-11e7-8c2b-87c8ce9d120c.png)
 
 
+# CONECTARNOS CON NUESTRO NUEVO ARCHIVO PPK
 
+Para conectarnos a nuestra maquina linux debemos abrir la herramienta Putty.
 
-
-
-
-
-
-Para conectarnos
 ![image](https://cloud.githubusercontent.com/assets/25909163/24841925/5b70d258-1d5d-11e7-9612-a20187420e82.png)
 
-En el TextBox "Host Name (Or IP Address)" introduce la direccion DNS que copiaste anteriormente como se muestra 
+En el TextBox "Host Name (Or IP Address)" introduce la direccion DNS que copiaste anteriormente como se muestra a continuación:
 
+![image](https://cloud.githubusercontent.com/assets/25909163/24842097/72767338-1d60-11e7-87c4-7c32f5503316.png)
 
+Luego en la parte izquierda (Category) sigue la ruta : "Connection > SSH > Auth" como se muestra en la siguiente imagen: 
 
+![image](https://cloud.githubusercontent.com/assets/25909163/24842115/d97ca17e-1d60-11e7-8f7e-f6803a267bb2.png)
+
+Presiona el Botón "Browse" y busca el archivo PPK que recientemente has creado para abrirlo como en el siguiente ejemplo:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24842130/0bfaba6e-1d61-11e7-8285-9396d1c7ba26.png)
+
+Posteriormente presiona el botón OPEN:
+
+Putty abrirá una consola conectando con tu maquina de Linux en AWS a la espera de que introduzcas el usuario "Login As" en este caso, como mi maquina es Ubuntu introduciré "Ubuntu" y después presiono la tecla enter.
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24842170/b03a056c-1d61-11e7-9471-26dc4bde0f7a.png)
+
+Putty nos mostrara la siguiente imagen en la cual como se puede ver, ya estamos conectados y habilitados para trabajar sobre linea de comandos en nuestro equipo con Sistema Operativo Linux.
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24842179/db8dd82e-1d61-11e7-8fe7-0a1de07db869.png)
 
 
 
