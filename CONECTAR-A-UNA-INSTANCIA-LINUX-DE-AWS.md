@@ -8,9 +8,9 @@ El sistema operativo LINUX de forma nativa, no cuenta con una herramienta de acc
 
 Para identificar la instancia con la cual deseamos conectarnos, es necesario obtener la dirección DNS con la cual configuraremos la herramienta Putty, para esto es necesario que copies la dirección de la pantalla de instancia como se muestra a continuación:
 
-![image](https://cloud.githubusercontent.com/assets/25909163/24841878/7bbedd26-1d5c-11e7-96c2-d4b75dde5ed4.png)
+![image](https://cloud.githubusercontent.com/assets/25909163/24842049/6b48f1d6-1d5f-11e7-8cf9-03f7c0549198.png)
 
-La direccion DNS es aquella que es una cadena de carateres seguida de "amazonaws.com".
+La dirección DNS es aquella que es una cadena de caracteres seguida de "amazonaws.com".
 
 Por ultimo necesitas la llave de Key-Pair.PEM maestra que fue generada para tu cuenta al momento de su apertura.
 
