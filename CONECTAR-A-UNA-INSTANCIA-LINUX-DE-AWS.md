@@ -26,9 +26,17 @@ Abre el archivo y PuttyGEn importara el archivo como se muestra en la siguiente 
 
 ![image](https://cloud.githubusercontent.com/assets/25909163/24842003/88d7b436-1d5e-11e7-935f-4f0d7096204c.png)
 
-Para guardar el certificado recientemente abierto en el nuevo formato presiona el boton "Save Private Key" (si gustas puedes poner un password pero a efectos de hacer este mini tutorial mas simple obviaremos este paso).
+Para guardar el certificado recientemente abierto en el nuevo formato presiona el botón "Save Private Key" (si gustas puedes poner un password pero a efectos de hacer este mini tutorial mas simple obviaremos este paso).
 
 ![image](https://cloud.githubusercontent.com/assets/25909163/24842014/db84c890-1d5e-11e7-94e9-106955e296b7.png)
+
+Escribe un nombre para el nuevo arhcivo a ser generado (te recomiendo que sea el mismo nombre del archivo PEM origanal) y guarda el mismo para generar el nuevo archivo PPK.
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24842065/c5c17d7c-1d5f-11e7-85f5-d64429220255.png)
+
+Así habrás generado el archivo PPK como se muestra a continuación (archivo PEM que dio origen al archivo PPK):
+
+![image](https://cloud.githubusercontent.com/assets/25909163/24842080/0182ca5a-1d60-11e7-8c2b-87c8ce9d120c.png)
 
 
 
