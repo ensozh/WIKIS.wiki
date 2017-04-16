@@ -6,7 +6,7 @@ Ya hemos realizado en nuestro tutorial anterior el proceso de instalación de Pu
 
 Vamos a comenzar a realizar la configuración de nuestro servidor Puppet en el mismo equipo donde realizamos la instalación anteriormente.
 
-1. ESTABLECER EL NOMBRE DEL SERVIDOR PUPPET
+**1. ESTABLECER EL NOMBRE DEL SERVIDOR PUPPET**
 
 Es necesario establecer el nombre del servidor Puppet de tal forma que este pueda ser encontrado por sus dependientes, además de esto se debe incluir cada nombre DNS al cual los agentes deberan conectar.
 
@@ -43,4 +43,9 @@ Esto creara el certificado Puppet Master con el apropiado registro DNS.  Una vez
 ![image](https://cloud.githubusercontent.com/assets/25909163/25072969/a2d7bb4c-22a9-11e7-97fb-c03537487485.png)
 
 Cancele el proceso presionando Ctrl -C
+
+**2. CONFIGURAR LOS MÓDULOS Y MANIFIESTOS**
+
+Como esta instalación ha sido realizada sin previa configuración definida anteriormente, debemos crear el Manifiesto principal y contar con los módulos necesarios.
+
 
