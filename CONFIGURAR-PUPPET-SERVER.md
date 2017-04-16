@@ -18,4 +18,29 @@ como se podrá observar, en este caso nuestro equipo tiene el nombre "ip-172-31-
 
 ![image](https://cloud.githubusercontent.com/assets/25909163/25072630/a7068192-22a1-11e7-8adc-2ef60e368ac2.png)
 
+Ahora debemos editar el archivo Puppet.conf para configurar el DNS con el nombre de nuestro equipo recientemente cambiado. En el caso de nuestra instalación, el archivo se encuentra en la ruta /etc/puppet/. Nos ubicamos en esta posicion:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/25072846/fa9f6a44-22a6-11e7-9393-c9a443f30974.png)
+
+y si realizamos un listado del contenido de este directorio podremos ver que el archivo que queremos editar "puppet.conf" se encuentra ahí:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/25072857/44255f48-22a7-11e7-9ab1-b68f568cb6d4.png)
+
+procedemos a editarlo con el commando "sudo nano puppet.conf"
+
+En la parte de MAIN se debe aumentar el texto "dns_alt_names = puppet" como se muestra a continuación:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/25072878/e119395a-22a7-11e7-8bdd-725b8f4008cd.png)
+
+habiendo realizado esto, grabamos el archivo presionando Ctrl - X y luego la letra Y confirmando los cambios.
+
+Como en nuestro caso estamos realizando solamente la instalacion de un servidor Puppet, ejecutaremos el siguiente comando:
+
+$ sudo puppet master --verbose --no-daemonize
+
+Esto creara el certificado Puppet Master con el apropiado registro DNS.  Una vez terminado el comando este mostrara la version de puppet ejecutandose. 
+
+![image](https://cloud.githubusercontent.com/assets/25909163/25072969/a2d7bb4c-22a9-11e7-97fb-c03537487485.png)
+
+Cancele el proceso presionando Ctrl -C
 
