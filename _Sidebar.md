@@ -1,9 +1,7 @@
 # WIKI's
 * [CONCEPTOS BÁSICOS DE LINUX](https://github.com/ensozh/WIKIS/wiki/CONCEPTOS-BASICOS-DE-LINUX)
 
-* Hosting
-    * Provisioning
-         * [MIP/MAD - How to Provision Tenants in Devland](https://github.com/AbilaDevOps/AbilaDevOpsRepo/wiki/MIP-MAD----How-to-Provision-a-Tenant)
+* [COMO CONECTAR CON UNA MAQUINA LINUX EN AWS](https://github.com/ensozh/WIKIS/wiki/CONECTAR-A-UNA-INSTANCIA-LINUX-DE-AWS)
 
 * Tools
   * [Splunk Installation](https://github.com/AbilaDevOps/AbilaDevOpsRepo/
