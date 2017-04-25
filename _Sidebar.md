@@ -1,7 +1,5 @@
-# Abila DevOps Wiki
-* Products
-    * FR50
-         * [CONCEPTOS BÁSICOS DE LINUX](https://github.com/ensozh/WIKIS/wiki/CONCEPTOS-BASICOS-DE-LINUX)
+# WIKI's
+* [CONCEPTOS BÁSICOS DE LINUX](https://github.com/ensozh/WIKIS/wiki/CONCEPTOS-BASICOS-DE-LINUX)
 
 * Hosting
     * Provisioning
