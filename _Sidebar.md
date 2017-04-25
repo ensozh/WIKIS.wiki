@@ -6,5 +6,5 @@
 * [OPERACIONES BASICAS CON GIT HUB ](https://github.com/ensozh/WIKIS/wiki/GITHUB-FOR-DUMMIES)
 
 * [INSTALAR PUPPET SERVER EN INSTANCIA LINUX - EC2 - AWS](https://github.com/ensozh/WIKIS/wiki/INSTALAR-PUPPET-SERVER-EN-INSTANCIA-LINUX-EN-EC2)
-* Tools
-  * [Splunk Installation](https://github.com/AbilaDevOps/AbilaDevOpsRepo/
+
+  * [INSTALAR PUPPET AGENT EN INSTANCIA LINUX](https://github.com/ensozh/WIKIS/wiki/INSTALAR-PUPPET-AGENT-EN-DESKTOP-LINUX)
