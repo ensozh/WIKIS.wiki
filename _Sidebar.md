@@ -1,7 +1,7 @@
 # Abila DevOps Wiki
 * Products
     * FR50
-         * [Sage Exchange Desktop - Installation](https://github.com/AbilaDevOps/AbilaDevOpsRepo/wiki/Sage-Exchange-Desktop-Installation)
+         * [CONCEPTOS BÁSICOS DE LINUX](https://github.com/ensozh/WIKIS/wiki/CONCEPTOS-BASICOS-DE-LINUX)
 
 * Hosting
     * Provisioning
