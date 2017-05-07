@@ -25,6 +25,12 @@ Ahora vamos a probar la comunicación de nuestro equipo windows y su coordinaci�
 
 ![image](https://cloud.githubusercontent.com/assets/25909163/25784759/8e493672-3340-11e7-83e7-4d8d86f6b0a3.png)
 
-LO que hará este manifest es establecer en el equipo windows a el nodo "Router" con la dirección IP 192.168.0.1
+Lo que hará este manifest es establecer en el equipo windows a el nodo "Router" con la dirección IP 192.168.0.1
+
+Una vez creado el manifest utilizaremos powershell para acceder a su ubicación. como prueba de que la ejecución de este manifest tendra un efecto podemos tratar de comunicarnos con el host router mediante el siguiente comando "ping router" pero veremos que powershell nos dira que no encuentra el host solicitado como se ve en la siguiente imagen:
+
+![image](https://cloud.githubusercontent.com/assets/25909163/25784782/3a2d203e-3341-11e7-8006-40fd692f6296.png)
+
+Ahora procederemos a aplicar el manifiesto host.pp con el comando "puppet apply -t host.pp" y verificaremos que puppet aplicara la configuración establecida en el manfiesto como se muestra a continuación:
 
 
