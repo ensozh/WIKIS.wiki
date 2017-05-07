@@ -33,4 +33,8 @@ Una vez creado el manifest utilizaremos powershell para acceder a su ubicación.
 
 Ahora procederemos a aplicar el manifiesto host.pp con el comando "puppet apply -t host.pp" y verificaremos que puppet aplicara la configuración establecida en el manfiesto como se muestra a continuación:
 
+![image](https://cloud.githubusercontent.com/assets/25909163/25784818/a23b4b92-3341-11e7-800d-7857e147163b.png)
 
+y para verificar que nuestro agente de windows tiene funcionando y coordinando el agente con el servidor puppet realizaremos nuevamente el comando "ping router" y podremos verificar que windows ya conoce que que la dirección IP de router es 192.168.0.1 (obviamente nos dará el mensaje de Connection Time Out) porque el supuesto equipo router no existe.
+
+![image](https://cloud.githubusercontent.com/assets/25909163/25784841/e972cb8e-3341-11e7-9a2f-23670eadeb64.png)
