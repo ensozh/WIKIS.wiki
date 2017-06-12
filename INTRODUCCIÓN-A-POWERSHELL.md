@@ -67,6 +67,31 @@ A continuación ejecutaremos el comando "Get-command -Module Posh-SSH" y veremos
 Ahora ejecutaremos el comando "Find-Module Posh-SSH | Install-Module" y veremos que nuestro equipo encuentra el origen para descargar la herramienta pero nos pide que confirmemos nuestra intención de instalar esta herramienta de una fuente externa, cabalmente desde NUGGET como se ve a continuación:
 
 ![image](https://user-images.githubusercontent.com/25909163/27053827-cb82ea7a-4f8c-11e7-9254-5e360798ae48.png)
+Debido a que esa es nuestra intención presionaremos en el botón "Yes"
+Powershell completara la descarga como se muestra a continuación:
+![image](https://user-images.githubusercontent.com/25909163/27053909-15494bb8-4f8d-11e7-9fe7-797a40a090c7.png)
+
+POsteriormente nos pedirá que confirmemos para que se proceda con la instalación de lo recientemente descargado:
+![image](https://user-images.githubusercontent.com/25909163/27054011-6ee33350-4f8d-11e7-83d9-803d24ea046c.png)
+Aceptaremos la instalación presionando el botón "Yes to All".
+
+Ahora volveremos a ejecutar el comando "Get-Command -Module Posh" y podremos ver que ahora si nos da el resultado de las posibles opciones para el uso de esta herramienta recientemente instalada:
+
+![image](https://user-images.githubusercontent.com/25909163/27054376-b2038b34-4f8e-11e7-82e1-393009db7310.png)
+
+Como ultimo paso mostrare el comando que debe ejecutarse para poder conectarnos desde nuestro equipo (Windows 2012) a un equipo que soporte conexiones SSH sin tener la herramienta PUTTY instalada en nuestra maquina. Para esto ejecutaremos el comando New.SSHSession -ComputerName [dirección IP del equipo al cual queremos conectarnos] -Credential  (Get-Credential)
+
+El equipo remoto aunque en este ejemplo no se muestre, nos solicitara los credenciales y el password para establecer la conexión.
+
+![image](https://user-images.githubusercontent.com/25909163/27054668-af785c72-4f8f-11e7-86f9-8abc1ffc87d0.png)
+
+
+
+
+
+
+
+
 
 
 
