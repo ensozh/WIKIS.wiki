@@ -20,6 +20,40 @@ Posteriormente ejecute el comando "Set-ExecutionPolicy Unrestricted", esta ejecu
 
 Una vez ejecutado este comando podremos comenzar a trabajar con Scripts durante esta sesión de Powershell.
 
+4.- Ahora comenzaremos con la creación de nuestro primer SCRIPT, para esto necesitamos abrir la herramienta "PowerShell Integrated Scripting Environment". Esta herramienta también debe ser ejecutada como administrador puesto que en su entorno de resultados se verán los resultados de los comandos o scripts que vayamos a crear.
+
+Este script va a ser algo sencillo, que es lo que hará:
+    i.- Obtendrá el contenido del directorio actual y lo guardara en el archivo LISTADO.TXT
+    ii.- Buscara el texto Documents en el archivo recientemente creado y esta linea donde se encuentre este texto sera 
+    guardado en el archivo resultado.txt
+    iii.- Limpiara la pantalla
+    iv.- Mostrara el contenido del archivo resultado el cual lógicamente sera el resultado de la búsqueda del texto 
+    Documents en el vaciado del archivo Listado.txt
+
+el codigo entonces sería el siguiente:
+______________________________________________________________________________
+#. [GUARDA EL CONTENIDO DEL DIRECTORIO ACTUAL EN EL ARCHIVO LISTADO.TXT EN EL ESCRITORIO]
+Get-ChildItem | Format-Table | Out-File -FilePath C:\Users\Administrator\Desktop\SCRIPTS\listado.txt 
+
+#. [BUSCA EL TEXTO "DOCUMENTS" EN EL ARCHIVO CREADO Y GUARDA EL RESULTADO EN EL NUEVO ARCHIVO RESULTADO.TXT]
+Select-String "Documents" C:\Users\Administrator\Desktop\SCRIPTS\listado.txt | Out-File -Filepath C:\Users\Administrator\Desktop\SCRIPTS\resultado.txt
+
+#. [LIMPÌA LA PANTALLA]
+Clear-Host
+
+#. [MUESTRA EL CONTENIDO DEL ARCHIVO RESULTADO.TXT]
+Get-Content C:\Users\Administrator\Desktop\SCRIPTS\resultado.txt
+___________________________________________________________________
+
+mostrando nuestro Script, seria asi:
+![image](https://user-images.githubusercontent.com/25909163/27044168-a9a67a60-4f6a-11e7-853a-06be365ee6e1.png)
+
+si lo ejecutamos presionando F5 el resultado deberá ser:
+
+![image](https://user-images.githubusercontent.com/25909163/27044221-cdf577b8-4f6a-11e7-9506-9e5d3dc45fd9.png)
+
+Por ultimo grabaremos nuestro primer Scripts con el nombre "CREAR ARCHIVOS Y BÚSQUEDA DE CADENA" 
+
 
 
 
