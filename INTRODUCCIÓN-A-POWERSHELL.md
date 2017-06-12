@@ -52,7 +52,23 @@ si lo ejecutamos presionando F5 el resultado deberá ser:
 
 ![image](https://user-images.githubusercontent.com/25909163/27044221-cdf577b8-4f6a-11e7-9506-9e5d3dc45fd9.png)
 
-Por ultimo grabaremos nuestro primer Scripts con el nombre "CREAR ARCHIVOS Y BÚSQUEDA DE CADENA" 
+Por último grabaremos nuestro primer Scripts con el nombre "CREAR ARCHIVOS Y BÚSQUEDA DE CADENA" 
+
+5.- INSTALACIÓN DE UNA HERRAMIENTA CON POWERSHELL
+Luego de haber aprendido a habilitar la ejecución de Powershell y crear nuestro primer script, vamos a realizar la instalación de una herramienta que nos permita realizar conexiones mediante el protocolo SSH. (emulando el uso de una herramienta como la conocida PUTTY)
+
+como primer paso limpiaremos nuestra ventana de comandos de powershell para comenzar desde cero (no la cierres puesto que como indique en los primeros pasos, nuestra ventana de powershell cuenta con la protección de ejecución de Scripts deshabilitada para que podamos trabajar).
+
+Para limpiar la pantalla ejecuta el comando "Clear-Host"
+A continuación ejecutaremos el comando "Get-command -Module Posh-SSH" y veremos que no nos da ningún resultado puesto que POSH-SSH no se encuentra instalado.
+
+![image](https://user-images.githubusercontent.com/25909163/27053728-5256e778-4f8c-11e7-8a1a-0b842ff0f0c9.png)
+
+Ahora ejecutaremos el comando "Find-Module Posh-SSH | Install-Module" y veremos que nuestro equipo encuentra el origen para descargar la herramienta pero nos pide que confirmemos nuestra intención de instalar esta herramienta de una fuente externa, cabalmente desde NUGGET como se ve a continuación:
+
+![image](https://user-images.githubusercontent.com/25909163/27053827-cb82ea7a-4f8c-11e7-9254-5e360798ae48.png)
+
+
 
 
 
