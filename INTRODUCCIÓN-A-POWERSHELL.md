@@ -84,18 +84,10 @@ Como ultimo paso mostrare el comando que debe ejecutarse para poder conectarnos 
 El equipo remoto aunque en este ejemplo no se muestre, nos solicitara los credenciales y el password para establecer la conexión.
 
 ![image](https://user-images.githubusercontent.com/25909163/27054668-af785c72-4f8f-11e7-86f9-8abc1ffc87d0.png)
+Obtendremos la siguiente petición en la cual Powershell nos pedirá que confirmemos nuestra intención de establecer la conexión mostrándonos el Fingerprint del servidor al cual nos estamos conectando. Aceptamos y Powershell nos mostrara la SessionID, Host  y estado:
 
+![image](https://user-images.githubusercontent.com/25909163/27054900-9bfef574-4f90-11e7-865e-960d63e1b232.png)
 
+Por ultimo para este punto, probaremos la ejecución de un comando en base a SSH en nuestro servidor recientemente conectado para esto ejecutaremos el comando "Invoke-SSHCommand -SessionID 0 -Command 'uname -a'" y obtendremos la siguiente imagen donde se puede verificar el resultado de la operación:
 
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/25909163/27055185-a004a50a-4f91-11e7-96bc-31e52ad010e8.png)
